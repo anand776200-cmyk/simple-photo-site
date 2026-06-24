@@ -1,0 +1,32 @@
+img {
+    width: 30%;
+    margin: 1.666%;
+    border-radius: 0.3em;
+    transition-duration: 0.3s;
+}
+
+body {
+    margin: 0 1.6666%;
+    background-color: #dee2e6;
+}
+
+h1 {
+    width: 30%;
+    padding-bottom: 7px;
+    padding-top: 10px;
+    margin: 0 1.666%;
+    border-bottom: 2px solid #adb5bd75;
+    font-family: "Roboto Condensed", sans-serif;
+    /* font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal; */
+
+}
+
+img:hover {
+    width: 33.33%;
+    margin: 0;
+    transform: translateY(-0.5em);
+    /* padding: -30px; */
+    box-shadow: 10px 20px 20px #263c41;
+}
